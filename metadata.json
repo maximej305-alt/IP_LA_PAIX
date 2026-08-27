@@ -1,0 +1,6 @@
+{
+  "name": "Institut Polytechnique LA PAIX - Portail Officiel",
+  "description": "Portail web institutionnel de l'Institut Polytechnique LA PAIX (IPP) : actualités, communiqués, événements, documents, galerie, notifications Web Push et consultation automatisée des résultats scolaires via fichiers Excel originaux.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
